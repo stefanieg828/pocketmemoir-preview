@@ -1,14 +1,14 @@
 {
-  "name": "PocketMemoir",
-  "short_name": "PocketMemoir",
-  "description": "A cartoon scrapbook for the random stuff life drops on you.",
+  "name": "pocket memoir",
+  "short_name": "pocket memoir",
+  "description": "An app to keep life a little more organized.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#fff3df",
-  "theme_color": "#9b2d4a",
+  "theme_color": "#fff3df",
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -27,6 +27,13 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "fun.pocketmemoir.app",
+      "url": "https://play.google.com/store/apps/details?id=fun.pocketmemoir.app"
     }
   ]
 }
